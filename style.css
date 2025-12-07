@@ -1,0 +1,91 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100vw;
+    height: 100vh;
+}
+
+.inputNav {
+    background-color:antiquewhite;
+    height: 20vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+input {
+    height: 8vh;
+    width: 35vw;
+    outline: none;
+    border-radius: 16px;
+    text-align: center;
+    font-size: 28px;
+}
+
+input::placeholder{
+    font-size: 28px;
+}
+
+#shape{
+ height: 8vh;
+    width: 8vw;
+    border-radius: 16px;
+    font-size: larger;
+    font-weight: 600;
+}
+
+#color{
+    height: 8vh;
+    width: 8vw;
+    border-radius: 16px;
+    font-size: larger;
+    font-weight: 600;
+    padding: 10px;
+}
+
+button {
+    height: 8vh;
+    width: 13vw;
+    outline: none;
+    border-radius: 16px;
+    font-size: larger;
+    font-weight: 600;
+}
+
+button:hover{
+    background-color: crimson;
+    color: antiquewhite;
+}
+
+.boxCont{
+    border: 1px solid red;
+    background-color: rgb(174, 214, 214);
+    height: 70vh;
+    width: 80vw;
+    margin: 30px auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 10px;
+    align-content: start;
+}
+
+.square{
+    height: 100px;
+    width: 100px;
+    background-color: brown;
+    margin: 10px;
+}
+
+.circle{
+    height: 100px;
+    width: 100px;
+    background-color: brown;
+    margin: 10px;
+    border-radius: 50%;
+}
